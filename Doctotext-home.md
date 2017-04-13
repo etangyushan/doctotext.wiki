@@ -1,6 +1,6 @@
  Welcome to the doctotext wiki!
 
-# Doctotext 介绍
+# 介绍
   Doctotext  是一个识别文件类型，并解析出文件内容和文件属性的 c++ 源码
 
 ## 支持的文件类型
